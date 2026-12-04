@@ -1,0 +1,4 @@
+Coloque aqui as fotos dos quatro membros.
+Depois abra dados/membros.js e adicione os caminhos no array fotos de cada cadastro.
+Exemplo: fotos: ["assets/fotos/membros/luana-1.jpg", "assets/fotos/membros/luana-2.jpg"]
+Não é necessário alterar o JavaScript do perfil: o carrossel lê todas as fotos automaticamente.

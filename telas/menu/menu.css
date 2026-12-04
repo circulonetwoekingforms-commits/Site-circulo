@@ -1,0 +1,101 @@
+* {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #050606;
+            color: #eaf2f8;
+            font-family: Arial, sans-serif;
+        }
+
+        main {
+            max-width: 520px;
+            margin: auto;
+            padding: 24px 20px 100px;
+        }
+
+        header {
+            text-align: center;
+            margin: 12px 0 45px;
+        }
+
+        header img {
+            width: 42px;
+            vertical-align: middle;
+        }
+
+        .brand {
+            color: #ffd36a;
+            font: 22px Georgia, serif;
+        }
+
+        h1 {
+            font-size: 29px;
+        }
+
+        .gold {
+            color: #ffc34d;
+        }
+
+        p {
+            color: #cbd7df;
+            line-height: 1.5
+        }
+
+        .action {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            width: 100%;
+            padding: 19px 15px;
+            margin: 15px 0;
+            background: #090c0c;
+            border: 1px solid #b6811c;
+            border-radius: 17px;
+            color: white;
+            text-align: left;
+            cursor: pointer
+        }
+
+        .action img {
+            width: 38px;
+            height: 38px;
+            object-fit: contain
+        }
+
+        .arrow {
+            margin-left: auto;
+            color: #ffc34d;
+            font-size: 25px
+        }
+
+        small {
+            color: #b9c3cc
+        }
+
+        nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #080909;
+            border-top: 1px solid #55400f;
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 5px
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 12px;
+            text-align: center
+        }
+
+        nav img {
+            width: 24px;
+            height: 24px;
+            display: block;
+            margin: auto auto 5px
+        }\n

@@ -1,0 +1,154 @@
+* {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #050606;
+            color: #eaf2f8;
+            font-family: Arial, sans-serif
+        }
+
+        main {
+            max-width: 520px;
+            margin: auto;
+            padding: 24px 16px 100px
+        }
+
+        header {
+            text-align: center;
+            margin: 12px 0 38px
+        }
+
+        header img {
+            width: 42px;
+            vertical-align: middle
+        }
+
+        .brand {
+            color: #ffd36a;
+            font: 22px Georgia, serif
+        }
+
+        h1 {
+            font-size: 30px;
+            margin-bottom: 8px
+        }
+
+        p {
+            line-height: 1.5;
+            color: #cbd7df
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #b6811c;
+            border-radius: 25px;
+            background: #0a0d0d;
+            color: white;
+            font-size: 15px;
+            margin: 10px 0 15px
+        }
+
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 18px
+        }
+
+        .chip {
+            background: #080a0a;
+            color: white;
+            border: 1px solid #a57418;
+            border-radius: 25px;
+            padding: 9px 12px;
+            font-size: 12px
+        }
+
+        .chip.active {
+            background: #ffc34d;
+            color: #171006
+        }
+
+        .member {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px;
+            margin: 12px 0;
+            width: 100%;
+            text-align: left;
+            background: #090c0c;
+            border: 1px solid #956914;
+            border-radius: 17px;
+            color: white;
+            cursor: pointer
+        }
+
+        .member img {
+            width: 66px;
+            height: 66px;
+            border-radius: 50%;
+            border: 1px solid #ffc34d;
+            object-fit: cover
+        }
+
+        .member b {
+            display: block;
+            margin-bottom: 5px
+        }
+
+        .member .name {
+            color: #ffc34d;
+            font-size: 14px;
+            margin-bottom: 4px
+        }
+
+        .member small {
+            color: #b9c3cc
+        }
+
+        .arrow {
+            margin-left: auto;
+            color: #ffc34d;
+            font-size: 24px
+        }
+
+        nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #080909;
+            border-top: 1px solid #55400f;
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 5px
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 12px;
+            text-align: center
+        }
+
+        nav img {
+            width: 24px;
+            height: 24px;
+            display: block;
+            margin: auto auto 5px
+        }\n
+
+/* Lista vertical de membros — cada linha abre o perfil individual. */
+.members-list { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+.member { display: flex; align-items: center; gap: 12px; padding: 12px; margin: 0; width: 100%; text-align: left; background: #090c0c; border: 1px solid #956914; border-radius: 17px; color: white; cursor: pointer; }
+.member img { flex: 0 0 66px; width: 66px; height: 66px; border-radius: 50%; border: 1px solid #ffc34d; object-fit: cover; }
+.member .member-photo-placeholder { padding: 12px; object-fit: contain; opacity: .65; }
+.member b { display: block; margin-bottom: 5px; }
+.member .name { color: #ffc34d; font-size: 14px; margin-bottom: 4px; }
+.member small { color: #b9c3cc; }
+.arrow { margin-left: auto; color: #ffc34d; font-size: 24px; }
+.empty-state { padding: 20px; text-align: center; color: #b9c3cc; }

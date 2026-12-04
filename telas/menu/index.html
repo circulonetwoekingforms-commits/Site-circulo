@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Menu | Círculo Networking</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+    <main>
+        <header>
+            <img src="../../assets/logos/circulo.png" alt="Logo">
+            <div class="brand">Círculo network</div>
+        </header>
+
+        <h1>Onde você deseja ir?</h1>
+        <p>Escolha uma opção para continuar.</p>
+
+        <button class="action" onclick="abrirFormulario('presence')">
+            <img src="../../assets/icons/presence.svg" alt="">
+            <span>Confirmar presença<br><small>no encontro</small></span>
+            <span class="arrow">→</span>
+        </button>
+
+        <button class="action" onclick="abrirFormulario('indication')">
+            <img src="../../assets/icons/indication.svg" alt="">
+            <span>Registrar indicação</span>
+            <span class="arrow">→</span>
+        </button>
+
+        <button class="action" onclick="abrirFormulario('newMember')">
+            <img src="../../assets/icons/new-member.svg" alt="">
+            <span>Novo membro</span>
+            <span class="arrow">→</span>
+        </button>
+
+        <a class="action" href="../membros/index.html" style="text-decoration:none">
+            <img src="../../assets/icons/menbros.png" alt="">
+            <span>Consultar membros</span>
+            <span class="arrow">→</span>
+        </a>
+    </main>
+
+    <nav class="site-nav">
+        <a href="../../index.html"><img src="../../assets/icons/inicio.png" alt="">Início</a>
+        <a href="../circulo/index.html"><img src="../../assets/icons/circulo.png" alt="">Círculo</a>
+        <a href="../membros/index.html"><img src="../../assets/icons/menbros.png" alt="">Membros</a>
+        <a href="../menu/index.html"><img src="../../assets/icons/menu.png" alt="">Menu</a>
+    </nav>
+    <script src="../../dados/formularios.js"></script>
+</body>
+
+</html>

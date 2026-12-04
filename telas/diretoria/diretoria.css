@@ -1,0 +1,140 @@
+* {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #050606;
+            color: #eaf2f8;
+            font-family: Arial, sans-serif;
+        }
+
+        main {
+            max-width: 520px;
+            margin: auto;
+            padding: 24px 20px 110px;
+        }
+
+        header {
+            text-align: center;
+            margin: 12px 0 30px;
+        }
+
+        header img {
+            width: 250px;
+            vertical-align: middle;
+        }
+
+        .brand {
+            color: #ffd36a;
+            font: 22px Georgia, serif;
+        }
+
+        h1 {
+            color: #ffc34d;
+            font-size: 40px;
+            text-align: center;
+            margin-top: -40px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #cbd7df;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+
+        .members {
+            display: grid;
+            gap: 16px;
+        }
+
+        .member {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 16px;
+            border: 1px solid #956914;
+            border-radius: 16px;
+            background: #090c0c;
+            color: white;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+
+        .member:hover {
+            background: #17140d;
+        }
+
+        .member img {
+            width: 76px;
+            height: 76px;
+            border-radius: 50%;
+            border: 2px solid #ffc34d;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .member-info strong {
+            display: block;
+            font-size: 16px;
+            margin-bottom: 7px;
+        }
+
+        .member-info span {
+            color: #ffc34d;
+            font-size: 13px;
+        }
+
+        .actions {
+            display: grid;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .action {
+            display: block;
+            text-align: center;
+            padding: 14px;
+            border: 1px solid #956914;
+            border-radius: 12px;
+            color: #ffc34d;
+            text-decoration: none;
+        }
+
+        nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #080909;
+            border-top: 1px solid #55400f;
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 5px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        nav img {
+            width: 24px;
+            height: 24px;
+            display: block;
+            margin: auto auto 5px;
+        }
+
+        nav a.active {
+            color: #ffc34d;
+        }
+
+        @media (max-width: 360px) {
+            .member img {
+                width: 62px;
+                height: 62px;
+            }
+        }\n

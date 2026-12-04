@@ -1,0 +1,15 @@
+
+:root{--bg:#050606;--panel:#0b0f10;--gold:#f7b735;--gold2:#ffd36a;--text:#eaf2f8;--muted:#b7c3cc;--line:#8e6417}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#030404;color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+body{background:radial-gradient(ellipse at 50% 35%,#171306 0%,#050606 55%,#020303 100%);padding-bottom:90px}
+button,input{font:inherit}button{cursor:pointer}
+.gold{color:var(--gold2)}
+.site-nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:560px;display:grid;grid-template-columns:repeat(4,1fr);padding:9px 10px calc(9px + env(safe-area-inset-bottom));background:rgba(2,4,4,.96);border-top:1px solid #34270d;backdrop-filter:blur(15px);z-index:20}
+.site-nav a{display:grid;justify-items:center;gap:4px;padding:4px 2px;color:#bdc8ce;text-decoration:none;font-size:11px}
+.site-nav img{width:23px;height:23px;object-fit:contain}
+.site-nav a.active{color:var(--gold2)}
+.page{width:100%;max-width:560px;min-height:100dvh;margin:auto;padding:22px 18px 110px}
+.page-header{text-align:center;margin:8px 0 28px}
+.page-header img{display:block;width:48px;height:48px;object-fit:contain;margin:0 auto 5px}
+.page-brand{color:var(--gold2);font:22px Georgia,serif}

@@ -1,0 +1,291 @@
+/* Perfis individuais - Círculo Networking */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #050606;
+  --panel: #0b0f10;
+  --gold: #f7b735;
+  --gold2: #ffd36a;
+  --text: #eaf2f8;
+  --muted: #b7c3cc;
+  --line: #8e6417;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #030404;
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  background: radial-gradient(ellipse at 50% 25%, #171306 0%, #050606 55%, #020303 100%);
+  padding-bottom: 90px;
+}
+
+.profile-app {
+  width: 100%;
+  max-width: 560px;
+  min-height: 100dvh;
+  margin: auto;
+  padding: 18px 20px 32px;
+}
+
+.profile-header {
+  text-align: center;
+  margin: 8px 0 28px;
+}
+
+.profile-header img {
+  display: block;
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  margin: 0 auto 5px;
+}
+
+.profile-brand {
+  color: var(--gold2);
+  font: 22px Georgia, serif;
+}
+
+.profile-back {
+  display: inline-block;
+  margin: 0 0 14px;
+  padding: 8px 0;
+  color: var(--gold2);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.profile-card {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 28px 22px 24px;
+  border: 1px solid rgba(247, 183, 53, .38);
+  border-radius: 24px;
+  background: radial-gradient(ellipse at top, rgba(247, 183, 53, .10), transparent 50%), linear-gradient(160deg, #101313, #060808);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, .35);
+}
+
+.profile-card:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 22%;
+  right: 22%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold2), transparent);
+}
+
+
+.profile-photo {
+  display: block;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  object-position: center 1%;
+
+  margin: 0 auto 20px;
+
+  border-radius: 50%;
+  border: 3px solid var(--gold);
+
+  box-shadow:
+    0 0 0 5px rgba(247, 183, 53, 0.08),
+    0 0 25px rgba(247, 183, 53, 0.22);
+
+  background: #111;
+}
+
+
+
+.profile-name {
+  margin: 0 0 8px;
+  font-size: 29px;
+  line-height: 1.15;
+  text-transform: capitalize;
+}
+
+.profile-category {
+  display: inline-block;
+  margin: 4px 0 0;
+  padding: 7px 13px;
+  border-radius: 30px;
+  border: 1px solid rgba(0, 4, 255, 0.28);
+  background: rgba(247, 183, 53, .07);
+  color: var(--gold2);
+  font-size: 12px;
+}
+
+.profile-divider {
+  width: 54px;
+  height: 2px;
+  margin: 22px auto;
+  background: var(--gold);
+  box-shadow: 0 0 12px #ffad20;
+}
+
+.profile-logo {
+  display: block;
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+  margin: 0 auto 14px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 0 18px rgba(0, 140, 255, 0.20);
+}
+
+.profile-company {
+  margin: 0;
+  font-size: 23px;
+  line-height: 1.25;
+}
+
+.profile-description {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 12px 0 0;
+}
+
+.profile-contacts {
+  display: grid;
+  gap: 11px;
+  margin-top: 25px;
+}
+
+.profile-contact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 54px;
+  padding: 13px 15px;
+  border: 1px solid rgba(247, 183, 53, .28);
+  border-radius: 15px;
+  background: linear-gradient(120deg, #151919, #090b0b);
+  color: var(--text);
+  text-align: left;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 650;
+  transition: transform .18s, border-color .18s, filter .18s;
+}
+
+.profile-contact img {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.profile-contact .contact-arrow {
+  margin-left: auto;
+  color: var(--gold2);
+  font-size: 20px;
+}
+
+.profile-contact.whatsapp {
+  border-color: rgba(64, 190, 112, .45);
+}
+
+.profile-contact.whatsapp .contact-arrow {
+  color: #69df91;
+}
+
+.profile-contact.instagram {
+  border-color: rgba(201, 102, 173, .42);
+}
+
+.profile-contact.instagram .contact-arrow {
+  color: #e7a1d1;
+}
+
+.profile-contact.disabled {
+  opacity: .45;
+  cursor: default;
+}
+
+.profile-contact:not(.disabled):hover {
+  transform: translateY(-2px);
+  border-color: var(--gold);
+  filter: brightness(1.08);
+}
+
+.profile-footnote {
+  margin: 15px 0 0;
+  color: #85919a;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.profile-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 560px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 9px 10px calc(9px + env(safe-area-inset-bottom));
+  background: rgba(2, 4, 4, .96);
+  border-top: 1px solid #34270d;
+  backdrop-filter: blur(15px);
+  z-index: 10;
+}
+
+.profile-nav a {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 4px 2px;
+  color: #bdc8ce;
+  text-decoration: none;
+  font-size: 11px;
+}
+
+.profile-nav img {
+  width: 23px;
+  height: 23px;
+  object-fit: contain;
+}
+
+.profile-nav a.active {
+  color: var(--gold2);
+}
+
+@media(max-width:380px) {
+  .profile-app {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .profile-card {
+    padding: 24px 16px 20px;
+  }
+
+  .profile-name {
+    font-size: 26px;
+  }
+
+  .profile-company {
+    font-size: 21px;
+  }
+}
+
+/* Galeria/carrossel de fotos do membro */
+.profile-gallery{display:flex;flex-direction:column;align-items:center}
+.profile-gallery .profile-photo{width:min(100%,340px);height:300px;border-radius:18px;object-fit:cover;object-position:center;background:#111;margin:0 auto 12px}
+.profile-photo-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;border:1px dashed #956914;color:#b9a06b;text-align:center;padding:20px}
+.profile-photo-placeholder span{font-size:42px;color:var(--gold)}
+.profile-photo-placeholder strong{font-size:16px;color:var(--gold2)}
+.profile-photo-placeholder small{font-size:11px;line-height:1.4;color:var(--muted)}
+.gallery-controls{display:flex;align-items:center;justify-content:center;gap:22px;margin:0 0 18px}
+.gallery-controls button{width:38px;height:34px;border:1px solid #956914;border-radius:10px;background:#0b0f10;color:var(--gold2);font-size:24px;line-height:1}
+.gallery-count{font-size:12px;color:var(--muted);min-width:45px;text-align:center}
